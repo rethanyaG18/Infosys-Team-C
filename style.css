@@ -1,0 +1,63 @@
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.container {
+  background: #ffffff;
+  width: 420px;
+  padding: 35px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.container h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+/* 🔥 THIS IS THE KEY */
+.form {
+  display: flex;
+  flex-direction: column;   /* forces vertical layout */
+}
+
+/* Inputs */
+.form input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border: 1px solid #777;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+/* Green Button */
+.form button {
+  width: 100%;
+  padding: 14px;
+  background: #0a7a00;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #066000;
+}
